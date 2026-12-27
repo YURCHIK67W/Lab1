@@ -1,0 +1,23 @@
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\TaxiLib\bin\Debug\net10.0\TaxiLib.deps.json
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\TaxiLib\bin\Debug\net10.0\TaxiLib.dll
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\TaxiLib\bin\Debug\net10.0\TaxiLib.pdb
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\TaxiLib\obj\Debug\net10.0\TaxiLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\TaxiLib\obj\Debug\net10.0\TaxiLib.AssemblyInfoInputs.cache
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\TaxiLib\obj\Debug\net10.0\TaxiLib.AssemblyInfo.cs
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\TaxiLib\obj\Debug\net10.0\TaxiLib.csproj.CoreCompileInputs.cache
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\TaxiLib\obj\Debug\net10.0\TaxiLib.dll
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\TaxiLib\obj\Debug\net10.0\refint\TaxiLib.dll
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\TaxiLib\obj\Debug\net10.0\TaxiLib.pdb
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\TaxiLib\obj\Debug\net10.0\ref\TaxiLib.dll
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\TaxiLib\obj\Debug\net10.0\TaxiLib.csproj.Up2Date
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\TaxiLib\bin\Debug\net10.0\TaxiLib.deps.json
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\TaxiLib\bin\Debug\net10.0\TaxiLib.dll
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\TaxiLib\bin\Debug\net10.0\TaxiLib.pdb
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\TaxiLib\obj\Debug\net10.0\TaxiLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\TaxiLib\obj\Debug\net10.0\TaxiLib.AssemblyInfoInputs.cache
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\TaxiLib\obj\Debug\net10.0\TaxiLib.AssemblyInfo.cs
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\TaxiLib\obj\Debug\net10.0\TaxiLib.csproj.CoreCompileInputs.cache
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\TaxiLib\obj\Debug\net10.0\TaxiLib.dll
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\TaxiLib\obj\Debug\net10.0\refint\TaxiLib.dll
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\TaxiLib\obj\Debug\net10.0\TaxiLib.pdb
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\TaxiLib\obj\Debug\net10.0\ref\TaxiLib.dll

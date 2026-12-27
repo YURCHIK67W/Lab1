@@ -1,0 +1,36 @@
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\bin\Debug\net10.0\Lab1.exe
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\bin\Debug\net10.0\Lab1.deps.json
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\bin\Debug\net10.0\Lab1.runtimeconfig.json
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\bin\Debug\net10.0\Lab1.dll
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\bin\Debug\net10.0\Lab1.pdb
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\bin\Debug\net10.0\TaxiLib.dll
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\bin\Debug\net10.0\TaxiLib.pdb
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\obj\Debug\net10.0\Lab1.csproj.AssemblyReference.cache
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\obj\Debug\net10.0\Lab1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\obj\Debug\net10.0\Lab1.AssemblyInfoInputs.cache
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\obj\Debug\net10.0\Lab1.AssemblyInfo.cs
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\obj\Debug\net10.0\Lab1.csproj.CoreCompileInputs.cache
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\obj\Debug\net10.0\Lab1.csproj.Up2Date
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\obj\Debug\net10.0\Lab1.dll
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\obj\Debug\net10.0\refint\Lab1.dll
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\obj\Debug\net10.0\Lab1.pdb
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\obj\Debug\net10.0\Lab1.genruntimeconfig.cache
+C:\Users\Aqtepl\Downloads\Lab1_Taxi\Lab1\obj\Debug\net10.0\ref\Lab1.dll
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\bin\Debug\net10.0\Lab1.exe
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\bin\Debug\net10.0\Lab1.deps.json
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\bin\Debug\net10.0\Lab1.runtimeconfig.json
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\bin\Debug\net10.0\Lab1.dll
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\bin\Debug\net10.0\Lab1.pdb
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\bin\Debug\net10.0\TaxiLib.dll
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\bin\Debug\net10.0\TaxiLib.pdb
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\obj\Debug\net10.0\Lab1.csproj.AssemblyReference.cache
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\obj\Debug\net10.0\Lab1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\obj\Debug\net10.0\Lab1.AssemblyInfoInputs.cache
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\obj\Debug\net10.0\Lab1.AssemblyInfo.cs
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\obj\Debug\net10.0\Lab1.csproj.CoreCompileInputs.cache
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\obj\Debug\net10.0\Lab1.csproj.Up2Date
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\obj\Debug\net10.0\Lab1.dll
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\obj\Debug\net10.0\refint\Lab1.dll
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\obj\Debug\net10.0\Lab1.pdb
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\obj\Debug\net10.0\Lab1.genruntimeconfig.cache
+C:\Users\uraka\OneDrive\Рабочий стол\Курсовая\Lab1\obj\Debug\net10.0\ref\Lab1.dll
